@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Initialize repository",
+    "description": "Create a new Git repository for the project",
+    "completed": false,
+    "priority": "high"
+  },
+  {
+    "id": 2,
+    "title": "Create a new project",
+    "description": "Create a new project using Magic",
+    "completed": true,
+     "priority": "low"
+  },
+  {
+    "id": 3,
+    "title": "Install dependencies",
+    "description": "Install required npm packages",
+    "completed": false,
+     "priority": "medium"
+  },
+  {
+    "id": 4,
+    "title": "Set up linting",
+    "description": "Configure ESLint and Prettier",
+    "completed": true,
+     "priority": "low"
+  },
+  {
+    "id": 5,
+    "title": "Create basic UI",
+    "description": "Add initial HTML and CSS for layout",
+    "completed": false,
+     "priority": "high"
+  },
+  {
+    "id": 6,
+    "title": "Add API endpoints",
+    "description": "Create CRUD endpoints for tasks",
+    "completed": false,
+     "priority": "high"
+  },
+  {
+    "id": 7,
+    "title": "Write tests",
+    "description": "Add unit tests for core functionality",
+    "completed": false,
+      "priority": "medium"
+  },
+  {
+    "id": 8,
+    "title": "Set up CI",
+    "description": "Add GitHub Actions workflow for tests",
+    "completed": true,
+     "priority": "low"
+  },
+  {
+    "id": 9,
+    "title": "Prepare demo",
+    "description": "Create demo data and documentation",
+    "completed": false,
+     "priority": "low"
+  },
+  {
+    "id": 10,
+    "title": "Release v1.0",
+    "description": "Tag and publish the first release",
+    "completed": false,
+       "priority": "medium"
+  }
+]
